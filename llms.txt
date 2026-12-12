@@ -1,6 +1,6 @@
 # Abdullah Al Salma (عبدالله آل سلمى)
 
-> Abdullah Al Salma is a Researcher & Inventor at Aramco's Research & Development Center in Dhahran, Saudi Arabia. He is a named inventor on 13 US patent filings — 5 granted, 5 published, 3 filed — covering chemical processing, robotics, pipeline systems, and coating technologies.
+> Abdullah Al Salma is a Researcher & Inventor at Aramco's Research & Development Center in Dhahran, Saudi Arabia. He is a named inventor on 13 US patent filings — 6 granted, 4 published, 3 filed — covering chemical processing, robotics, pipeline systems, and coating technologies.
 
 Also written as: Abdullah M. Al Salma, Abdullah AlSalma, Abdullah Bin Salma, عبدالله محمد آل سلمى, عبدالله بن سلمى, آل سلمى.
 
@@ -15,6 +15,7 @@ Also written as: Abdullah M. Al Salma, Abdullah AlSalma, Abdullah Bin Salma, ع�
 
 ## Granted US Patents
 
+- US 12,814,574 B2 — Methods and Systems for Eroding and Preventing Deposits Within Vessels (granted 2026-12-01)
 - US 12,715,108 B2 — Robots for Servicing Metal Equipment (granted 2026-08-25)
 - US 12,637,915 B1 — Pipeline Valve Systems and Methods (granted 2026-05-26)
 - US 12,479,014 B2 — Systems and Processes for Chemical Processing (granted 2025-11-25)
@@ -25,7 +26,6 @@ Also written as: Abdullah M. Al Salma, Abdullah AlSalma, Abdullah Bin Salma, ع�
 
 - US 2026/0218835 A1 — Bypassing a Portion of a Pipeline (published 2026-07-30)
 - US 2026/0199935 A1 — Movable Coating System (published 2026-07-16)
-- US 2026/0183806 A1 — Methods and Systems for Eroding and Preventing Deposits Within Vessels (published 2026-07-02)
 - US 2026/0185645 A1 — System for Determining Conditions Within a Pipeline (published 2026-07-02)
 - US 2026/0185925 A1 — System for Determining Degradation Conditions Within a Pipeline (published 2026-07-02)
 
